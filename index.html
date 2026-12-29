@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-192.png">
-<link rel="manifest" href="manifest.webmanifest">
+<script>if(!/iPhone|iPad|iPod/.test(navigator.userAgent)){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l)}</script>
 
 <style>
 :root{color-scheme:only light;--goldt:#f7e7bf;--card:#fffcf6;--ink:#4b3328;--h1:#c3cb9c;--h2:#7f8b52;--h3:#5f6b3c}
@@ -30,13 +30,13 @@ li img{width:36px;height:36px;border-radius:9px;display:block}
 label{display:block;font-weight:600;margin:0 0 8px}input{width:100%;font:inherit;color:inherit;min-height:50px;border:0;border-radius:12px;background:#ede4d3;padding:0 14px;-webkit-appearance:none;appearance:none}
 button{font:inherit;cursor:pointer;border:0;min-height:50px;width:100%;border-radius:14px}
 .pri{background:#b0552f;color:#fff;font-weight:600;margin-top:10px}.pri:disabled{opacity:.6}.lnk{background:none;color:#9c4828;margin-top:10px;font-size:15px;min-height:44px}
-#err{color:#9c4828;font-size:15px;margin:8px 0 0;min-height:21px}:focus-visible{outline:3px solid #9c4828;outline-offset:2px}
+#gate.auto{background:none;box-shadow:none;text-align:center}#gate.auto label,#gate.auto input{display:none}#gate.auto .pri{background:#fffcf6;color:#4b3328;opacity:1}#err{color:#9c4828;font-size:15px;margin:8px 0 0;min-height:21px}:focus-visible{outline:3px solid #9c4828;outline-offset:2px}
 </style></head><body>
 <div id="splash"><svg class="pt" preserveAspectRatio="xMidYMax slice" aria-hidden="true" viewBox="0 0 92 199"><rect width="92" height="199" fill="var(--goldt)"/><circle cx="66" cy="82" r="11" fill="#e2b04a"/><g transform="translate(-8 64) scale(1.2 1.95)"><g><path d="M0 36C14 22 26 20 40 33S72 40 92 26V90H0Z" fill="var(--h1)"/><path d="M0 36C14 22 26 20 40 33S72 40 92 26" transform="translate(0 7)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1"/><path d="M0 36C14 22 26 20 40 33S72 40 92 26" transform="translate(0 14)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1"/></g><g><path d="M0 44C12 42 24 50 42 46S74 32 92 42V90H0Z" fill="var(--h2)"/><path d="M0 44C12 42 24 50 42 46S74 32 92 42" transform="translate(0 7)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1.2"/><path d="M0 44C12 42 24 50 42 46S74 32 92 42" transform="translate(0 14)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1.2"/></g><g><path d="M0 62C16 48 32 50 50 58S78 62 92 56V90H0Z" fill="var(--h3)"/><path d="M0 62C16 48 32 50 50 58S78 62 92 56" transform="translate(0 7)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1.2"/></g></g></svg><svg class="ls" preserveAspectRatio="xMidYMax slice" aria-hidden="true" viewBox="0 0 160 100"><rect width="160" height="100" fill="var(--goldt)"/><circle cx="118" cy="44" r="9.5" fill="#e2b04a"/><g transform="translate(0 30) scale(1.7392 1)"><g><path d="M0 36C14 22 26 20 40 33S72 40 92 26V90H0Z" fill="var(--h1)"/><path d="M0 36C14 22 26 20 40 33S72 40 92 26" transform="translate(0 7)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1"/><path d="M0 36C14 22 26 20 40 33S72 40 92 26" transform="translate(0 14)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1"/></g><g><path d="M0 44C12 42 24 50 42 46S74 32 92 42V90H0Z" fill="var(--h2)"/><path d="M0 44C12 42 24 50 42 46S74 32 92 42" transform="translate(0 7)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1.2"/><path d="M0 44C12 42 24 50 42 46S74 32 92 42" transform="translate(0 14)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1.2"/></g><g><path d="M0 62C16 48 32 50 50 58S78 62 92 56V90H0Z" fill="var(--h3)"/><path d="M0 62C16 48 32 50 50 58S78 62 92 56" transform="translate(0 7)" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="1.2"/></g></g></svg><p>Vietnam<br>’27</p></div>
 <main><section class="box" id="how" hidden><h1>Put the app on your iPhone</h1><ol>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.500 12 3.500l4 4M7 11H6v9h12v-9h-1"/></svg><span>Tap Share<small>If you don't see it, tap the three dots first</small></span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.500" y="4.500" width="15" height="15" rx="4"/><path d="M12 8.500v7M8.500 12h7"/></svg><span>Tap Add to Home Screen, then Add<small>You may need to tap View More or scroll down</small></span></li>
-<li><img src="icon-180.png" alt=""><span>Open it from your home screen<small>Type the password there, just once</small></span></li></ol>
+<li><img src="icon-180.png" alt=""><span>Open it from your home screen<small id="last">Wait a moment the first time</small></span></li></ol>
 <button class="lnk" id="here">Open it here instead</button></section>
 <form class="box" id="gate" hidden><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go"><p id="err" role="alert"></p><button class="pri" id="go">Open</button></form></main>
 <script>// Opens the locked files and keeps them on this phone. Used by the start page and by the app itself.
@@ -71,17 +71,20 @@ const TRIP=(()=>{
 <script>
 (async()=>{
  const $=i=>document.getElementById(i),app=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches,ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
- const say=t=>$('err').textContent=t,gate=()=>{$('how').hidden=true;$('gate').hidden=false};
- const ready=async()=>{await navigator.serviceWorker.ready;if(!navigator.serviceWorker.controller)await new Promise(r=>{navigator.serviceWorker.addEventListener('controllerchange',r,{once:true});setTimeout(r,4000)})};
+ const say=t=>$('err').textContent=t,linkKey=/^#k=([a-z-]+)$/.exec(location.hash)?.[1],gate=()=>{$('how').hidden=true;$('gate').hidden=false};
+ const ready=async()=>{await Promise.race([navigator.serviceWorker.ready,new Promise((_,no)=>setTimeout(()=>no(Object.assign(new Error('no worker'),{worker:true})),15000))]);if(!navigator.serviceWorker.controller)await new Promise(r=>{navigator.serviceWorker.addEventListener('controllerchange',r,{once:true});setTimeout(r,4000)})};
  if(!('serviceWorker'in navigator)||!window.caches||!crypto.subtle){gate();$('go').disabled=true;say('This browser can\'t open the app. Try Safari, not a private tab.');return}
  navigator.serviceWorker.register('sw.js').catch(()=>{});
  const open=async(k,m)=>{let shown=false;await TRIP.sync(k,m,async s=>{if(s.ready&&!shown){shown=true;await ready();location.reload();await new Promise(()=>{})}});await ready();location.reload()};
  $('here').onclick=()=>{gate();$('pw').focus()};
  $('gate').onsubmit=async e=>{e.preventDefault();const b=$('go');if(!$('pw').value.trim()){say('Type the password first.');return}b.disabled=true;b.textContent='Opening…';say('');
-  try{const m=await TRIP.info(),k=await TRIP.unlock($('pw').value,m);if(!k){say('That\'s not the password.');$('pw').select();return}await TRIP.keep(k);navigator.storage?.persist?.().catch(()=>{});await open(k,m)}
-  catch(x){console.error(x);say('No connection. Try again when you have internet.')}finally{b.disabled=false;b.textContent='Open'}};
+  try{const m=await TRIP.info(),k=await TRIP.unlock($('pw').value,m);if(!k){$('gate').classList.remove('auto');say(linkKey?'This link no longer works. Ask for the new one.':'That\'s not the password.');$('pw').select();return}await TRIP.keep(k);navigator.storage?.persist?.().catch(()=>{});await open(k,m)}
+  catch(x){console.error(x);say(x.worker?'This browser can\'t open the app. Try Safari, not a private tab.':'No connection. Try again when you have internet.')}finally{b.disabled=false;b.textContent='Open'}};
  const k=await TRIP.key();
  if(k){try{const m=await TRIP.info();await open(k,m);return}catch(x){if(x.locked)await TRIP.forget();else{gate();say('Connect to the internet once to open your trip.');return}}}
- if(ios&&!app)$('how').hidden=false;else gate();
+ if(ios&&!app){$('how').hidden=false;$('here').hidden=!!linkKey;return}
+ if(!linkKey){gate();return}
+ // The link itself holds the key, so nobody has to type anything.
+ gate();$('gate').classList.add('auto');$('pw').value=linkKey;$('gate').requestSubmit();
 })();
 </script></body></html>
