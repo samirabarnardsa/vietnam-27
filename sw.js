@@ -4,7 +4,9 @@ self.addEventListener('install',e=>e.waitUntil(caches.open(SHELL).then(c=>c.addA
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 const scope=()=>self.registration.scope;
 self.addEventListener('fetch',e=>{
- const q=e.request,u=new URL(q.url);if(q.method!='GET'||u.origin!=location.origin||!u.href.startsWith(scope()))return;
+ const q=e.request,u=new URL(q.url);if(q.method!='GET'||u.origin!=location.origin)return;
+ if(u.pathname.startsWith('/_blob/')){e.respondWith(caches.open('trip-photos').then(c=>c.match(scope()+u.pathname.slice(1))).then(r=>r||new Response('',{status:404})));return}   // photos added in the app
+ if(!u.href.startsWith(scope()))return;
  const p=u.href.slice(scope().length).split(/[?#]/)[0];
  if(p=='trip.json'||p.endsWith('.bin')||p=='sw.js')return;
  e.respondWith((async()=>{
